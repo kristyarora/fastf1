@@ -1,0 +1,65 @@
+{
+  "project": "F1 Podium Prediction",
+  "author": "Your Name - 5th Semester ML Project",
+  "date_trained": "2025-11-20 13:40:16",
+  "dataset_size": {
+    "training": 12644,
+    "test": 3162
+  },
+  "features": {
+    "numerical": [
+      "grid_pos",
+      "q1_sec",
+      "driver_recent_mean_finish",
+      "pit_stops",
+      "driver_circuit_podiums",
+      "driver_circuit_races",
+      "team_recent_avg_pos",
+      "made_q3",
+      "made_q2",
+      "best_quali_sec",
+      "grid_differential",
+      "driver_experience",
+      "in_title_fight"
+    ],
+    "categorical": [
+      "circuitId",
+      "driverId",
+      "constructorId"
+    ],
+    "total": 16
+  },
+  "model_performance": {
+    "xgboost": {
+      "accuracy": 0.8209993674889311,
+      "f1_score": 0.6586248492159228,
+      "roc_auc": 0.8958603333299723
+    },
+    "lightgbm": {
+      "accuracy": 0.8608475648323846,
+      "f1_score": 0.6434359805510534,
+      "roc_auc": 0.8995199758949961
+    },
+    "catboost": {
+      "accuracy": 0.8655913978494624,
+      "f1_score": 0.6580852775543041,
+      "roc_auc": 0.9026772331678684
+    },
+    "stacking_ensemble": {
+      "accuracy": 0.8614800759013282,
+      "f1_score": 0.6551181102362205,
+      "roc_auc": 0.9006012608862504
+    }
+  },
+  "best_model": "CatBoost",
+  "best_roc_auc": 0.9026772331678684,
+  "python_version": "3.13.1",
+  "key_libraries": {
+    "scikit-learn": "1.0+",
+    "xgboost": "3.1+",
+    "lightgbm": "latest",
+    "catboost": "latest",
+    "pandas": "1.3+",
+    "numpy": "1.21+"
+  }
+}
